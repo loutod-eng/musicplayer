@@ -1,0 +1,9 @@
+# 1. 确保所有更改已提交
+git add .
+git commit -m "准备发布 v1.0.4"
+
+# 2. 创建版本标签
+git tag v1.0.4
+
+# 3. 推送标签到 GitHub
+git push origin v1.0.4
